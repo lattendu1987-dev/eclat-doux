@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -442,4 +442,36 @@ picks = [
 ]
 faq = [
   { q = "Czy kąpiel wysusza skórę?", a = "Bardzo gorąca woda i długie kąpiele mogą ją wysuszać. Wybieraj ciepłą wodę i od razu nawilżaj skórę." },
+]
+
+[[guide]]
+slug = "perfumy-na-prezent-swieta"
+icon = "🌸"
+title = "Perfumy na prezent świąteczny: jak wybrać bez pomyłki"
+description = "Rodziny zapachowe, zestaw miniatur, stężenie, format podróżny: na co zwrócić uwagę, by podarować perfumy, które naprawdę się spodobają."
+intro = "Perfumy to jeden z najczęstszych prezentów świątecznych, ale też jeden z najbardziej osobistych. Kilka wskazówek pomaga dobrze wybrać albo postawić na bezpieczniejszą alternatywę."
+sections = [
+  { h = "Najbezpieczniejsze wybory", bullets = [
+      "Podaruj perfumy, których ta osoba już używa, jeśli je znasz.",
+      "Zestaw miniatur, żeby sama wybrała ulubiony zapach.",
+      "Format podróżny jej zwykłych perfum: wygodny i często tańszy.",
+  ] },
+  { h = "Jeśli wybierasz nowy zapach", bullets = [
+      "Sprawdź, jaką rodzinę zapachową lubi: kwiatową, drzewną, świeżą, gourmand czy ambrową.",
+      "Woda toaletowa jest lżejsza; woda perfumowana intensywniejsza i często trwalsza.",
+      "Testuj na skórze, nie tylko na blotterze, i odczekaj kilka minut.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Zachowaj paragon i sprawdź warunki wymiany.",
+      "Przy skórze wrażliwej rozważ lżejszą mgiełkę lub perfumy do włosów.",
+      "Kupuj u zaufanego sprzedawcy, by uniknąć podróbek.",
+  ] },
+]
+picks = [
+  { label = "Zestawy miniatur perfum", why = "Kilka zapachów do wypróbowania.", query = "perfume discovery set" },
+  { label = "Perfumy w formacie podróżnym", why = "Wygodne i tańsze.", query = "travel size perfume" },
+  { label = "Atomizery do perfum", why = "Zabierz zapach wszędzie.", query = "refillable perfume atomizer" },
+]
+faq = [
+  { q = "Jak sprawdzić, jakie perfumy lubi?", a = "Zerknij dyskretnie na flakon w łazience albo zapytaj kogoś bliskiego. W przeciwnym razie zestaw miniatur to najbezpieczniejszy wybór." },
 ]

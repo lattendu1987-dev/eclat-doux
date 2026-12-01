@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -455,4 +455,37 @@ picks = [
 ]
 faq = [
   { q = "Does a bath dry out skin?", a = "Very hot water and long soaks can. Keep the water warm and moisturize right after." },
+]
+
+[[guide]]
+slug = "perfume-gift-christmas"
+date = "2026-12-01"
+icon = "🌸"
+title = "Giving perfume for Christmas: how to choose without getting it wrong"
+description = "Scent families, discovery sets, concentration, travel sizes: what to look for to give a perfume they'll actually love."
+intro = "Perfume is one of the most popular Christmas gifts, and one of the most personal. A few pointers help you choose well, or pick a safer alternative."
+sections = [
+  { h = "The safest options", bullets = [
+      "Give the perfume they already wear, if you know it.",
+      "A discovery set of minis so they can pick their favorite.",
+      "A travel size of their usual scent: handy and often cheaper.",
+  ] },
+  { h = "If you pick a new scent", bullets = [
+      "Find out which scent family they like: floral, woody, fresh, gourmand or amber.",
+      "Eau de toilette is lighter; eau de parfum is more intense and often longer-lasting.",
+      "Test on skin, not just a paper strip, and wait a few minutes before judging.",
+  ] },
+  { h = "Smart habits", bullets = [
+      "Keep the receipt and check exchange terms.",
+      "For sensitive skin, consider a lighter body mist or hair perfume.",
+      "Buy from a trusted seller to avoid counterfeits.",
+  ] },
+]
+picks = [
+  { label = "Perfume discovery sets", why = "Several minis to try.", query = "perfume discovery set samples" },
+  { label = "Travel-size perfumes", why = "Handy and more affordable.", query = "travel size perfume spray" },
+  { label = "Refillable perfume atomizers", why = "Take your scent anywhere.", query = "refillable perfume atomizer" },
+]
+faq = [
+  { q = "How do I find out which perfume they like?", a = "Peek at the bottle in their bathroom, or ask someone close to them. Otherwise, a discovery set is the safest choice." },
 ]

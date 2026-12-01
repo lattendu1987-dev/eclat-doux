@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -464,4 +464,37 @@ picks = [
 ]
 faq = [
   { q = "Un bain dessèche-t-il la peau ?", a = "Une eau très chaude et un bain trop long peuvent la dessécher. Restez sur une eau tiède à chaude et hydratez votre peau juste après." },
+]
+
+[[guide]]
+slug = "parfum-cadeau-noel"
+date = "2026-12-01"
+icon = "🌸"
+title = "Offrir un parfum à Noël : comment choisir sans se tromper"
+description = "Familles olfactives, coffret découverte, concentration, format voyage : les critères pour offrir un parfum qui plaira vraiment."
+intro = "Le parfum est l'un des cadeaux de Noël les plus offerts, mais aussi l'un des plus personnels. Quelques repères aident à faire le bon choix, ou à opter pour une alternative plus sûre."
+sections = [
+  { h = "Le plus sûr", bullets = [
+      "Offrir le parfum que la personne porte déjà, si vous le connaissez.",
+      "Un coffret découverte de miniatures, pour lui laisser choisir son préféré.",
+      "Un format voyage de son parfum habituel, pratique et souvent moins cher.",
+  ] },
+  { h = "Si vous choisissez un nouveau parfum", bullets = [
+      "Repérez la famille olfactive qu'elle ou il aime : florale, boisée, fraîche, gourmande ou ambrée.",
+      "Eau de toilette : plus légère ; eau de parfum : plus intense et souvent plus tenace.",
+      "Testez sur la peau, pas seulement sur une touche, et attendez quelques minutes avant de juger.",
+  ] },
+  { h = "Les bons réflexes", bullets = [
+      "Gardez le ticket de caisse et vérifiez les conditions d'échange.",
+      "Pour une peau sensible, préférez une brume ou un parfum pour les cheveux, plus légers.",
+      "Achetez chez un vendeur fiable pour éviter les contrefaçons.",
+  ] },
+]
+picks = [
+  { label = "Coffrets découverte de parfums", why = "Plusieurs miniatures à essayer.", query = "coffret découverte parfum miniatures" },
+  { label = "Parfums format voyage", why = "Pratique et plus abordable.", query = "parfum format voyage vaporisateur" },
+  { label = "Vaporisateurs rechargeables", why = "Pour emporter son parfum partout.", query = "vaporisateur parfum rechargeable voyage" },
+]
+faq = [
+  { q = "Comment savoir quel parfum elle ou il aime ?", a = "Regardez discrètement le flacon dans sa salle de bain, ou demandez à un proche. Sinon, un coffret découverte est l'option la plus sûre." },
 ]

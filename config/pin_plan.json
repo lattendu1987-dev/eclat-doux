@@ -77,6 +77,22 @@
    "en:bedroom-humidifier:c",
    "en:beauty-advent-calendar:c",
    "en:beauty-gift-sets-christmas:c"
+  ],
+  "2026-12-05": [
+   "fr:parfum-cadeau-noel:a",
+   "fr:parfum-cadeau-noel:b",
+   "fr:soin-cheveux-secs-hiver:c",
+   "fr:gommage-corps-hiver:c",
+   "fr:soin-pieds-secs-hiver:c",
+   "fr:demaquillant-doux-peau-hiver:c",
+   "fr:masque-visage-hydratant-hiver:c",
+   "en:perfume-gift-christmas:a",
+   "en:perfume-gift-christmas:b",
+   "en:dry-hair-winter-care:c",
+   "en:winter-body-scrub:c",
+   "en:dry-feet-winter-care:c",
+   "en:gentle-makeup-remover-winter:c",
+   "en:hydrating-face-mask-winter:c"
   ]
  }
 }
