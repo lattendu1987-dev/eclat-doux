@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -497,4 +497,39 @@ picks = [
 ]
 faq = [
   { q = "Comment savoir quel parfum elle ou il aime ?", a = "Regardez discrètement le flacon dans sa salle de bain, ou demandez à un proche. Sinon, un coffret découverte est l'option la plus sûre." },
+]
+
+[[guide]]
+slug = "accessoires-beaute-cadeau-noel"
+date = "2026-12-04"
+icon = "🪞"
+title = "Accessoires beauté à offrir à Noël : brosses, miroirs et trousses qui font plaisir"
+description = "Brosse démêlante, miroir lumineux, trousse de toilette, pinceaux : des idées de cadeaux beauté utiles et les critères pour bien les choisir."
+intro = "Les accessoires beauté sont des cadeaux sûrs : ils servent tous les jours et ne dépendent ni du type de peau ni des goûts en parfum. Voici les plus appréciés et ce qu'il faut regarder."
+sections = [
+  { h = "Idées qui plaisent à coup sûr", bullets = [
+      "Une brosse démêlante qui passe sur cheveux mouillés sans tirer.",
+      "Un miroir grossissant lumineux pour le maquillage ou la pose de lentilles.",
+      "Une jolie trousse de toilette ou un organisateur de maquillage.",
+      "Un set de pinceaux de maquillage avec étui.",
+  ] },
+  { h = "Les critères qui comptent", bullets = [
+      "Brosse : des picots souples et une forme adaptée au type de cheveux.",
+      "Miroir : un éclairage réglable et une batterie rechargeable par USB.",
+      "Trousse : une matière lavable et des compartiments pratiques.",
+      "Pinceaux : des poils doux et faciles à nettoyer.",
+  ] },
+  { h = "Pour un joli cadeau", bullets = [
+      "Associez un accessoire et un petit soin (crème mains, baume à lèvres).",
+      "Vérifiez la date de livraison estimée avant de commander.",
+      "Gardez le ticket pour un éventuel échange.",
+  ] },
+]
+picks = [
+  { label = "Brosses démêlantes", why = "Douces même sur cheveux mouillés.", query = "brosse démêlante cheveux" },
+  { label = "Miroirs lumineux grossissants", why = "Pour un maquillage précis.", query = "miroir maquillage lumineux grossissant" },
+  { label = "Trousses de toilette", why = "Pratiques pour voyager.", query = "trousse de toilette femme" },
+]
+faq = [
+  { q = "Quel accessoire offrir à quelqu'un qui ne se maquille pas ?", a = "Une brosse démêlante, une trousse de toilette ou des chouchous en satin plaisent à tout le monde." },
 ]

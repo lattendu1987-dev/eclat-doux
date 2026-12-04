@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -488,4 +488,39 @@ picks = [
 ]
 faq = [
   { q = "How do I find out which perfume they like?", a = "Peek at the bottle in their bathroom, or ask someone close to them. Otherwise, a discovery set is the safest choice." },
+]
+
+[[guide]]
+slug = "beauty-accessories-christmas-gifts"
+date = "2026-12-04"
+icon = "🪞"
+title = "Beauty accessories to give for Christmas: brushes, mirrors and bags people love"
+description = "Detangling brushes, lighted mirrors, toiletry bags, makeup brushes: useful beauty gift ideas and what to look for."
+intro = "Beauty accessories are safe gifts: they get used every day and don't depend on skin type or scent preferences. Here are the most appreciated ones and what to check."
+sections = [
+  { h = "Ideas that always land", bullets = [
+      "A detangling brush that glides through wet hair without pulling.",
+      "A lighted magnifying mirror for makeup or contact lenses.",
+      "A pretty toiletry bag or makeup organizer.",
+      "A makeup brush set with a case.",
+  ] },
+  { h = "What to look for", bullets = [
+      "Brush: flexible bristles and a shape suited to hair type.",
+      "Mirror: adjustable lighting and a USB-rechargeable battery.",
+      "Bag: washable material and handy compartments.",
+      "Makeup brushes: soft, easy-to-clean bristles.",
+  ] },
+  { h = "For a lovely gift", bullets = [
+      "Pair an accessory with a small treat (hand cream, lip balm).",
+      "Check the estimated delivery date before ordering.",
+      "Keep the receipt in case of an exchange.",
+  ] },
+]
+picks = [
+  { label = "Detangling brushes", why = "Gentle even on wet hair.", query = "detangling hair brush" },
+  { label = "Lighted magnifying mirrors", why = "For precise makeup.", query = "lighted magnifying makeup mirror" },
+  { label = "Toiletry bags", why = "Handy for travel.", query = "toiletry bag for women" },
+]
+faq = [
+  { q = "What to give someone who doesn't wear makeup?", a = "A detangling brush, a toiletry bag or satin scrunchies suit everyone." },
 ]

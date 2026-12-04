@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -474,4 +474,38 @@ picks = [
 ]
 faq = [
   { q = "Jak sprawdzić, jakie perfumy lubi?", a = "Zerknij dyskretnie na flakon w łazience albo zapytaj kogoś bliskiego. W przeciwnym razie zestaw miniatur to najbezpieczniejszy wybór." },
+]
+
+[[guide]]
+slug = "akcesoria-kosmetyczne-na-prezent"
+icon = "🪞"
+title = "Akcesoria kosmetyczne na prezent świąteczny: szczotki, lusterka i kosmetyczki"
+description = "Szczotka do rozczesywania, podświetlane lusterko, kosmetyczka, pędzle: praktyczne pomysły na prezent i na co zwrócić uwagę."
+intro = "Akcesoria kosmetyczne to bezpieczne prezenty: używa się ich codziennie i nie zależą od typu skóry ani gustu zapachowego. Oto najbardziej lubiane i co warto sprawdzić."
+sections = [
+  { h = "Pomysły, które zawsze się sprawdzają", bullets = [
+      "Szczotka do rozczesywania, która nie ciągnie mokrych włosów.",
+      "Podświetlane lusterko powiększające do makijażu lub soczewek.",
+      "Ładna kosmetyczka lub organizer na kosmetyki.",
+      "Zestaw pędzli do makijażu z etui.",
+  ] },
+  { h = "Na co zwrócić uwagę", bullets = [
+      "Szczotka: elastyczne ząbki i kształt dopasowany do włosów.",
+      "Lusterko: regulowane światło i akumulator ładowany przez USB.",
+      "Kosmetyczka: materiał do prania i praktyczne przegródki.",
+      "Pędzle: miękkie włosie, łatwe do czyszczenia.",
+  ] },
+  { h = "Na ładny prezent", bullets = [
+      "Połącz akcesorium z drobnym kosmetykiem (krem do rąk, balsam do ust).",
+      "Sprawdź przewidywaną datę dostawy przed zamówieniem.",
+      "Zachowaj paragon na wypadek wymiany.",
+  ] },
+]
+picks = [
+  { label = "Szczotki do rozczesywania", why = "Delikatne nawet dla mokrych włosów.", query = "detangling hair brush" },
+  { label = "Podświetlane lusterka", why = "Do precyzyjnego makijażu.", query = "lighted makeup mirror" },
+  { label = "Kosmetyczki", why = "Wygodne w podróży.", query = "toiletry bag" },
+]
+faq = [
+  { q = "Co podarować komuś, kto się nie maluje?", a = "Szczotka do rozczesywania, kosmetyczka lub satynowe gumki spodobają się każdemu." },
 ]
