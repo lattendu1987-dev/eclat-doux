@@ -10,10 +10,10 @@ from .site import e
 
 TEXT = {
     "fr": {
-        "title": "Black Friday 2026 : les offres, et nos conseils pour bien acheter",
-        "desc": "Black Friday le 27 novembre et Cyber Monday le 30 : les pages officielles d'offres Amazon, pays par pays, et nos guides pour choisir sans se tromper.",
-        "eyebrow": "🖤 Black Friday · 27 novembre",
-        "lead": "Le Black Friday a lieu le vendredi 27 novembre 2026, suivi du Cyber Monday le 30. Voici les pages officielles d'offres d'Amazon dans votre pays, et nos guides pour vérifier les bons critères avant de profiter d'une promo.",
+        "title": "Bons plans de Noël 2026 : codes promo et offres, et nos conseils pour bien acheter",
+        "desc": "Codes promo AliExpress de Noël, pages officielles d'offres Amazon pays par pays, et nos guides pour choisir sans se tromper.",
+        "eyebrow": "🎄 Bons plans de Noël",
+        "lead": "Pour vos cadeaux de Noël : les codes promo du moment, les pages officielles d'offres d'Amazon dans votre pays, et nos guides pour vérifier les bons critères avant de profiter d'une promo. Pensez à vérifier la date de livraison avant de commander.",
         "h_deals": "Les offres officielles, par pays",
         "h_tips": "3 réflexes avant d'acheter",
         "tips": ["Vérifiez d'abord les critères dans nos guides : une promo n'est une bonne affaire que si le produit vous convient.",
@@ -24,10 +24,10 @@ TEXT = {
         "note": "Liens d'affiliation lorsque disponibles. Les offres, prix et dates sont ceux affichés par Amazon au moment de votre visite.",
     },
     "en": {
-        "title": "Black Friday 2026: the deals, and how to buy smart",
-        "desc": "Black Friday on November 27 and Cyber Monday on November 30: Amazon's official deal pages by country, plus our guides to choose well.",
-        "eyebrow": "🖤 Black Friday · November 27",
-        "lead": "Black Friday falls on Friday, November 27, 2026, followed by Cyber Monday on the 30th. Here are Amazon's official deal pages in your country, and our guides to check the right criteria before grabbing a discount.",
+        "title": "Holiday deals 2026: offers and how to buy smart",
+        "desc": "Amazon's official deal pages by country, plus our guides to choose your Christmas gifts well.",
+        "eyebrow": "🎄 Holiday deals",
+        "lead": "For your Christmas shopping: Amazon's official deal pages in your country, and our guides to check the right criteria before grabbing a discount. Check delivery dates before ordering.",
         "h_deals": "Official deals, by country",
         "h_tips": "3 habits before you buy",
         "tips": ["Check the criteria in our guides first: a deal is only a good deal if the product suits you.",

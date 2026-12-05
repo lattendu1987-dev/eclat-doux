@@ -60,7 +60,7 @@ def page(site: dict, title: str, description: str, body: str, path: str, image: 
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top">
   <a class="brand" href="./"><span aria-hidden="true">🌸</span> {e(site['name'])}</a>
-  <nav aria-label="Navigation principale"><a href="./#guides">Guides</a><a href="black-friday.html">Black Friday</a><a href="meilleures-ventes.html">Top ventes</a><a href="a-propos.html">À propos</a><a href="en/">EN</a><a href="pl/">PL</a></nav>
+  <nav aria-label="Navigation principale"><a href="./#guides">Guides</a><a href="black-friday.html">Bons plans</a><a href="meilleures-ventes.html">Top ventes</a><a href="a-propos.html">À propos</a><a href="en/">EN</a><a href="pl/">PL</a></nav>
 </header>
 <div class="disclosure" role="note">{e(DISCLOSURE)} <a href="divulgation.html">En savoir plus</a></div>
 <main id="contenu">

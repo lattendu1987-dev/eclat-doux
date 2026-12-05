@@ -1,19 +1,20 @@
 # Codes promo AliExpress transmis par Awin (Black Friday / Cyber Monday 2026).
 # Affichés sur la page black-friday.html, avec un lien suivi vers la page officielle de la campagne.
 affid = "3138840"
-# Codes FR et PL expirés le 3 décembre 2026 : retirés.
+# Black Friday terminé : codes FR, PL (3 déc.) et UK (4 déc.) retirés.
 
-[en]
-mid = "7035"
-store = "AliExpress UK"
-landing = "https://www.aliexpress.com/ssr/300003465/gb-main-venue?disableNav=YES&pha_manifest=ssr&_immersiveMode=true&businessCode=guide"
-periods = ["Valid until December 4, 2026"]
-note = "For UK shoppers. One code per order, not combinable with other promotions. Full terms on AliExpress."
+[fr]
+mid = "26009"
+store = "AliExpress France"
+landing = "https://www.aliexpress.com/ssr/300003500/glo-main-venue-g7cjut?disableNav=YES&pha_manifest=ssr&_immersiveMode=true&businessCode=guide"
+periods = ["Promo de Noël : du lundi 7 au dimanche 13 décembre (23 h 59)"]
+note = "Valables sur les articles sélectionnés par AliExpress, un code par commande, non cumulables avec d'autres promotions."
 codes = [
-  ["IFPLVGIQ", "£5 off orders over £30"],
-  ["IFPDX2DG", "£10 off orders over £60"],
-  ["IFPGYD5I", "£18 off orders over £112"],
-  ["IFPAXRIJ", "£30 off orders over £180"],
-  ["IFPHELC3", "£40 off orders over £260"],
-  ["IFPLU83S", "£55 off orders over £360"],
+  ["12CSFR02", "2 € de remise dès 19 € d'achat"],
+  ["12CSFR05", "5 € de remise dès 45 € d'achat"],
+  ["12CSFR10", "10 € de remise dès 89 € d'achat"],
+  ["12CSFR15", "15 € de remise dès 139 € d'achat"],
+  ["12CSFR25", "25 € de remise dès 225 € d'achat"],
+  ["12CSFR39", "39 € de remise dès 345 € d'achat"],
+  ["12CSFR55", "55 € de remise dès 460 € d'achat"],
 ]
