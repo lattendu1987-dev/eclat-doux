@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -523,4 +523,38 @@ picks = [
 ]
 faq = [
   { q = "What to give someone who doesn't wear makeup?", a = "A detangling brush, a toiletry bag or satin scrunchies suit everyone." },
+]
+
+[[guide]]
+slug = "holiday-nail-polish-manicure"
+date = "2026-12-08"
+icon = "💅"
+title = "Holiday nail polish and care: a manicure that lasts until New Year's Eve"
+description = "Base coat, glitter polish, top coat, cuticle oil: what to look for in a festive at-home manicure that lasts."
+intro = "For the holidays, a glossy or glittery manicure finishes off an outfit nicely. With the right products and a few habits, you can get an at-home result that lasts several days."
+sections = [
+  { h = "The basics", bullets = [
+      "A protective base coat that helps polish grip better.",
+      "A color: red, burgundy, gold or glitter for the holidays.",
+      "A glossy top coat that protects the color and extends wear.",
+      "Cuticle oil for neat, cared-for edges.",
+  ] },
+  { h = "What to look for", bullets = [
+      "A wide, flexible brush that's easier to apply.",
+      "A polish that covers in two thin coats.",
+      "A gentle remover, ideally acetone-free if your nails are fragile.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Apply thin coats and let each one dry.",
+      "Run the top coat along the free edge of the nail to limit chips.",
+      "Moisturize hands and cuticles every night, especially in winter.",
+  ] },
+]
+picks = [
+  { label = "Glitter nail polish", why = "Holiday spirit at your fingertips.", query = "glitter nail polish" },
+  { label = "Glossy top coats", why = "For a manicure that lasts.", query = "long lasting glossy top coat" },
+  { label = "Cuticle oils", why = "Neat, cared-for edges.", query = "cuticle oil" },
+]
+faq = [
+  { q = "How do I remove glitter polish easily?", a = "Rest a remover-soaked cotton pad on the nail for a few minutes before wiping, or use a peel-off base coat underneath." },
 ]

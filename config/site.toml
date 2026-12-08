@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -532,4 +532,38 @@ picks = [
 ]
 faq = [
   { q = "Quel accessoire offrir à quelqu'un qui ne se maquille pas ?", a = "Une brosse démêlante, une trousse de toilette ou des chouchous en satin plaisent à tout le monde." },
+]
+
+[[guide]]
+slug = "vernis-ongles-fetes"
+date = "2026-12-08"
+icon = "💅"
+title = "Vernis et soin des ongles pour les fêtes : une manucure qui tient jusqu'au réveillon"
+description = "Base, vernis pailleté, top coat, huile cuticules : les critères pour une jolie manucure de fêtes faite maison, qui dure."
+intro = "Pour les fêtes, une manucure brillante ou pailletée complète joliment une tenue. Avec les bons produits et quelques gestes, on obtient à la maison un résultat qui tient plusieurs jours."
+sections = [
+  { h = "Les produits de base", bullets = [
+      "Une base protectrice, qui aide le vernis à mieux accrocher.",
+      "Un vernis de couleur : rouge, bordeaux, doré ou pailleté pour les fêtes.",
+      "Un top coat brillant, qui protège la couleur et prolonge la tenue.",
+      "Une huile pour cuticules, pour des contours nets et soignés.",
+  ] },
+  { h = "Les critères qui comptent", bullets = [
+      "Un pinceau large et souple, plus facile à appliquer.",
+      "Un vernis qui couvre en deux couches fines.",
+      "Un dissolvant doux, de préférence sans acétone si vos ongles sont fragiles.",
+  ] },
+  { h = "Les bons gestes", bullets = [
+      "Appliquez des couches fines et laissez sécher entre chaque couche.",
+      "Passez le top coat aussi sur la tranche de l'ongle pour limiter les éclats.",
+      "Hydratez mains et cuticules chaque soir, surtout en hiver.",
+  ] },
+]
+picks = [
+  { label = "Vernis pailletés", why = "L'esprit des fêtes au bout des doigts.", query = "vernis à ongles paillettes" },
+  { label = "Top coats brillants", why = "Pour une manucure qui dure.", query = "top coat vernis brillant longue tenue" },
+  { label = "Huiles pour cuticules", why = "Des contours nets et soignés.", query = "huile cuticules ongles" },
+]
+faq = [
+  { q = "Comment retirer facilement un vernis pailleté ?", a = "Posez un coton imbibé de dissolvant sur l'ongle quelques minutes avant de frotter, ou utilisez une base pelable sous le vernis." },
 ]

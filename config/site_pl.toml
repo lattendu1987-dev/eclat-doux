@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -508,4 +508,37 @@ picks = [
 ]
 faq = [
   { q = "Co podarować komuś, kto się nie maluje?", a = "Szczotka do rozczesywania, kosmetyczka lub satynowe gumki spodobają się każdemu." },
+]
+
+[[guide]]
+slug = "lakier-do-paznokci-na-swieta"
+icon = "💅"
+title = "Lakier i pielęgnacja paznokci na święta: manicure, który przetrwa do sylwestra"
+description = "Baza, brokatowy lakier, top coat, olejek do skórek: na co zwrócić uwagę, by zrobić w domu trwały świąteczny manicure."
+intro = "Na święta błyszczący lub brokatowy manicure pięknie uzupełnia strój. Z odpowiednimi kosmetykami i kilkoma nawykami można w domu uzyskać efekt, który utrzyma się kilka dni."
+sections = [
+  { h = "Podstawowe kosmetyki", bullets = [
+      "Baza ochronna, dzięki której lakier lepiej się trzyma.",
+      "Kolorowy lakier: czerwony, bordowy, złoty lub brokatowy na święta.",
+      "Błyszczący top coat, który chroni kolor i przedłuża trwałość.",
+      "Olejek do skórek dla zadbanych brzegów.",
+  ] },
+  { h = "Na co zwrócić uwagę", bullets = [
+      "Szeroki, elastyczny pędzelek, łatwiejszy w użyciu.",
+      "Lakier, który kryje w dwóch cienkich warstwach.",
+      "Delikatny zmywacz, najlepiej bez acetonu przy kruchych paznokciach.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Nakładaj cienkie warstwy i pozwól każdej wyschnąć.",
+      "Pociągnij top coatem także wolny brzeg paznokcia, by ograniczyć odpryski.",
+      "Nawilżaj dłonie i skórki każdego wieczoru, zwłaszcza zimą.",
+  ] },
+]
+picks = [
+  { label = "Brokatowe lakiery", why = "Świąteczny klimat na paznokciach.", query = "glitter nail polish" },
+  { label = "Błyszczące top coaty", why = "Dla trwałego manicure.", query = "glossy top coat" },
+  { label = "Olejki do skórek", why = "Zadbane brzegi paznokci.", query = "cuticle oil" },
+]
+faq = [
+  { q = "Jak łatwo zmyć brokatowy lakier?", a = "Połóż na paznokciu wacik nasączony zmywaczem na kilka minut przed przetarciem albo używaj bazy peel-off." },
 ]
