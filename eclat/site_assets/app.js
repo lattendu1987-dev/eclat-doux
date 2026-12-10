@@ -29,11 +29,12 @@
   if (!region) { var m = (navigator.language || "").split("-")[1]; if (m) region = m.toUpperCase(); }
   // Bouton AliExpress : seulement si un programme Awin accepté couvre le pays du visiteur.
   var ali = window.PAC_ALI;
-  if (ali && region && ali.mid[region]) {
+  var aliMid = ali && (ali.mid[region] || ali.mid["*"]);
+  if (aliMid) {
     document.querySelectorAll("a.btn-ali[data-ali]").forEach(function (a) {
       var q = a.getAttribute("data-ali").trim().replace(/\s+/g, "-");
       var target = "https://www.aliexpress.com/w/wholesale-" + encodeURIComponent(q) + ".html";
-      a.href = "https://www.awin1.com/cread.php?awinmid=" + ali.mid[region] + "&awinaffid=" + ali.affid + "&ued=" + encodeURIComponent(target);
+      a.href = "https://www.awin1.com/cread.php?awinmid=" + aliMid + "&awinaffid=" + ali.affid + "&ued=" + encodeURIComponent(target);
       a.hidden = false;
     });
   }

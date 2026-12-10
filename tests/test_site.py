@@ -172,3 +172,11 @@ class PromoCodesTest(unittest.TestCase):
         self.assertNotIn("IFPDX2DG", en)
         pl = (out / "pl" / "black-friday.html").read_text(encoding="utf-8")
         self.assertNotIn("PLBF24", pl)
+
+
+class AliGlobalTest(unittest.TestCase):
+    def test_global_fallback(self):
+        out = build(Path(tempfile.mkdtemp()) / "public")
+        js = (out / "stores.js").read_text(encoding="utf-8")
+        self.assertIn('"*":"6378"', js)
+        self.assertIn('ali.mid["*"]', (out / "app.js").read_text(encoding="utf-8"))

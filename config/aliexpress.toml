@@ -1,5 +1,5 @@
 # Programmes AliExpress acceptés sur Awin (éditeur 3138840).
-# Le bouton « AliExpress » n'apparaît que pour les visiteurs d'un pays couvert par un programme accepté.
+# Chaque pays utilise son programme ; les autres pays utilisent le programme mondial (regions = ["*"]).
 affid = "3138840"
 
 [[program]]
@@ -21,3 +21,9 @@ regions = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "GR", "HR
 name = "AliExpress PL"
 mid = "12044"
 regions = ["PL"]
+
+# Programme mondial : utilisé pour tous les pays sans programme spécifique (États-Unis, Canada, Australie…).
+[[program]]
+name = "AliExpress Global"
+mid = "6378"
+regions = ["*"]
