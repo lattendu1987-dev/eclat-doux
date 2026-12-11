@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -566,4 +566,38 @@ picks = [
 ]
 faq = [
   { q = "Comment retirer facilement un vernis pailleté ?", a = "Posez un coton imbibé de dissolvant sur l'ongle quelques minutes avant de frotter, ou utilisez une base pelable sous le vernis." },
+]
+
+[[guide]]
+slug = "soin-contour-yeux-hiver"
+date = "2026-12-11"
+icon = "👁️"
+title = "Contour des yeux en hiver : bien choisir son soin quand le froid et les écrans fatiguent le regard"
+description = "Crème, gel, patchs, applicateur froid : les critères pour choisir un soin du contour des yeux adapté à la saison froide."
+intro = "La peau du contour des yeux est fine et souvent la première à tirailler en hiver, entre le froid dehors, le chauffage dedans et les écrans. Un soin adapté et quelques gestes doux la rendent plus confortable."
+sections = [
+  { h = "Les grands types de soins", bullets = [
+      "Crème contour des yeux : plus riche, idéale le soir et pour les peaux sèches.",
+      "Gel : frais et léger, agréable le matin.",
+      "Patchs hydratants : un petit moment détente avant une soirée.",
+      "Applicateur froid ou roller : apprécié pour sa sensation de fraîcheur.",
+  ] },
+  { h = "Les critères qui comptent", bullets = [
+      "Une formule spécifique au contour des yeux, testée sous contrôle ophtalmologique de préférence.",
+      "Sans parfum si vos yeux sont sensibles ou si vous portez des lentilles.",
+      "Une texture qui pénètre vite pour ne pas gêner le maquillage.",
+  ] },
+  { h = "Les bons gestes", bullets = [
+      "Appliquez une petite quantité en tapotant du bout de l'annulaire, sans frotter.",
+      "Démaquillez-vous en douceur chaque soir.",
+      "Portez des lunettes de soleil les jours lumineux et enneigés.",
+  ] },
+]
+picks = [
+  { label = "Crèmes contour des yeux", why = "Le soin du soir.", query = "crème contour des yeux hydratante" },
+  { label = "Patchs yeux hydratants", why = "Un moment détente express.", query = "patchs yeux hydratants" },
+  { label = "Rollers visage froids", why = "Pour une sensation de fraîcheur.", query = "roller visage froid contour yeux" },
+]
+faq = [
+  { q = "Une crème visage peut-elle suffire pour les yeux ?", a = "Certaines le permettent, mais les soins conçus pour le contour des yeux ont des formules adaptées à cette zone sensible. Vérifiez l'étiquette." },
 ]

@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -557,4 +557,38 @@ picks = [
 ]
 faq = [
   { q = "How do I remove glitter polish easily?", a = "Rest a remover-soaked cotton pad on the nail for a few minutes before wiping, or use a peel-off base coat underneath." },
+]
+
+[[guide]]
+slug = "eye-cream-winter-care"
+date = "2026-12-11"
+icon = "👁️"
+title = "Eye area care in winter: choosing the right product when cold and screens tire your eyes"
+description = "Creams, gels, patches, cooling tools: what to look for in an eye care product for the cold season."
+intro = "The skin around the eyes is thin and often the first to feel tight in winter, between cold air outside, heating inside and screens. The right product and a few gentle habits make it more comfortable."
+sections = [
+  { h = "Main types", bullets = [
+      "Eye cream: richer, ideal at night and for dry skin.",
+      "Gel: fresh and light, nice in the morning.",
+      "Hydrating patches: a little pampering moment before an evening out.",
+      "Cooling tool or roller: liked for its fresh sensation.",
+  ] },
+  { h = "What to look for", bullets = [
+      "A formula made for the eye area, ideally ophthalmologist-tested.",
+      "Fragrance-free if your eyes are sensitive or you wear contact lenses.",
+      "A fast-absorbing texture that won't disturb makeup.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Apply a small amount by tapping with your ring finger, without rubbing.",
+      "Remove makeup gently every night.",
+      "Wear sunglasses on bright and snowy days.",
+  ] },
+]
+picks = [
+  { label = "Eye creams", why = "The evening step.", query = "hydrating eye cream" },
+  { label = "Hydrating eye patches", why = "A quick pampering moment.", query = "hydrating under eye patches" },
+  { label = "Cooling facial rollers", why = "For a fresh sensation.", query = "cooling face roller eyes" },
+]
+faq = [
+  { q = "Can my face cream work for my eyes?", a = "Some can, but eye-specific products are formulated for this sensitive area. Check the label." },
 ]

@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -541,4 +541,37 @@ picks = [
 ]
 faq = [
   { q = "Jak łatwo zmyć brokatowy lakier?", a = "Połóż na paznokciu wacik nasączony zmywaczem na kilka minut przed przetarciem albo używaj bazy peel-off." },
+]
+
+[[guide]]
+slug = "krem-pod-oczy-zima"
+icon = "👁️"
+title = "Okolice oczu zimą: jak wybrać kosmetyk, gdy mróz i ekrany męczą wzrok"
+description = "Krem, żel, płatki, chłodzący roller: na co zwrócić uwagę przy wyborze kosmetyku pod oczy na zimę."
+intro = "Skóra wokół oczu jest cienka i często jako pierwsza robi się zimą ściągnięta, przez mróz na zewnątrz, ogrzewanie w domu i ekrany. Odpowiedni kosmetyk i kilka delikatnych nawyków poprawiają jej komfort."
+sections = [
+  { h = "Główne rodzaje", bullets = [
+      "Krem pod oczy: bogatszy, idealny na noc i dla skóry suchej.",
+      "Żel: świeży i lekki, przyjemny rano.",
+      "Nawilżające płatki: chwila relaksu przed wieczornym wyjściem.",
+      "Chłodzący roller: lubiany za uczucie świeżości.",
+  ] },
+  { h = "Na co zwrócić uwagę", bullets = [
+      "Formuła przeznaczona do okolic oczu, najlepiej testowana okulistycznie.",
+      "Bez zapachu przy wrażliwych oczach lub soczewkach.",
+      "Szybko wchłaniająca się konsystencja, która nie przeszkadza w makijażu.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Nakładaj niewielką ilość, wklepując palcem serdecznym, bez pocierania.",
+      "Delikatnie zmywaj makijaż każdego wieczoru.",
+      "W jasne i śnieżne dni noś okulary przeciwsłoneczne.",
+  ] },
+]
+picks = [
+  { label = "Kremy pod oczy", why = "Wieczorny krok.", query = "hydrating eye cream" },
+  { label = "Nawilżające płatki pod oczy", why = "Szybka chwila relaksu.", query = "hydrating under eye patches" },
+  { label = "Chłodzące rollery", why = "Uczucie świeżości.", query = "cooling face roller" },
+]
+faq = [
+  { q = "Czy krem do twarzy wystarczy pod oczy?", a = "Niektóre tak, ale kosmetyki pod oczy mają formuły dopasowane do tej wrażliwej okolicy. Sprawdź etykietę." },
 ]
