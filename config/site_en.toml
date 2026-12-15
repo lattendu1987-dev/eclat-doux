@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -591,4 +591,38 @@ picks = [
 ]
 faq = [
   { q = "Can my face cream work for my eyes?", a = "Some can, but eye-specific products are formulated for this sensitive area. Check the label." },
+]
+
+[[guide]]
+slug = "morning-after-party-skincare"
+date = "2026-12-15"
+icon = "🌅"
+title = "The morning after a party: a gentle skincare routine for rested-looking skin"
+description = "Thorough makeup removal, hydration, patches, cooling mist: the habits and products for more comfortable skin after a night out."
+intro = "After a festive dinner or a late night, skin can look dull and tired. A gentle routine that night and the next morning helps get a fresher look back."
+sections = [
+  { h = "That night, even if late", bullets = [
+      "Always remove your makeup, even quickly, with a gentle oil or milk.",
+      "Apply a moisturizer or an overnight mask.",
+      "Drink a big glass of water before bed.",
+  ] },
+  { h = "The next morning", bullets = [
+      "A gentle cleanser, then a cooling mist or toner.",
+      "Hydrating eye patches while you have breakfast.",
+      "Moisturizer and lip balm.",
+      "Light makeup: a touch of highlighter is often enough.",
+  ] },
+  { h = "Useful products", bullets = [
+      "A face mist, pleasant and refreshing.",
+      "Eye patches, kept in the fridge for extra coolness.",
+      "An overnight mask to leave on while you sleep.",
+  ] },
+]
+picks = [
+  { label = "Face mists", why = "A fresh boost.", query = "hydrating face mist" },
+  { label = "Eye patches", why = "A quick morning step.", query = "under eye patches" },
+  { label = "Overnight masks", why = "Care while you sleep.", query = "overnight face mask" },
+]
+faq = [
+  { q = "Is sleeping in makeup once okay?", a = "Best avoided: even a quick removal with micellar water and a reusable pad is better." },
 ]

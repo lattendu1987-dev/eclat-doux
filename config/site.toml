@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -600,4 +600,38 @@ picks = [
 ]
 faq = [
   { q = "Une crème visage peut-elle suffire pour les yeux ?", a = "Certaines le permettent, mais les soins conçus pour le contour des yeux ont des formules adaptées à cette zone sensible. Vérifiez l'étiquette." },
+]
+
+[[guide]]
+slug = "routine-beaute-lendemain-fete"
+date = "2026-12-15"
+icon = "🌅"
+title = "Lendemain de fête : la routine beauté douce pour une peau reposée"
+description = "Démaquillage complet, hydratation, patchs, brume fraîche : les gestes et produits pour une peau plus confortable après une soirée."
+intro = "Après un repas de fêtes ou une soirée qui se termine tard, la peau peut paraître terne et fatiguée. Une routine douce, le soir même et le lendemain, aide à retrouver un teint plus frais."
+sections = [
+  { h = "Le soir, même tard", bullets = [
+      "Démaquillez-vous toujours, même rapidement, avec une huile ou un lait doux.",
+      "Appliquez une crème hydratante ou un masque de nuit.",
+      "Buvez un grand verre d'eau avant de dormir.",
+  ] },
+  { h = "Le lendemain matin", bullets = [
+      "Un nettoyant doux, puis une brume ou une lotion fraîche.",
+      "Des patchs hydratants pour le contour des yeux pendant le petit-déjeuner.",
+      "Une crème hydratante et un baume à lèvres.",
+      "Un maquillage léger : un peu d'enlumineur suffit souvent.",
+  ] },
+  { h = "Les produits utiles", bullets = [
+      "Une brume visage, agréable et rafraîchissante.",
+      "Des patchs pour les yeux, conservés au réfrigérateur pour plus de fraîcheur.",
+      "Un masque de nuit à laisser poser pendant le sommeil.",
+  ] },
+]
+picks = [
+  { label = "Brumes visage", why = "Pour un coup de fraîcheur.", query = "brume visage hydratante" },
+  { label = "Patchs yeux", why = "Un geste express le matin.", query = "patchs contour des yeux" },
+  { label = "Masques de nuit", why = "Un soin pendant le sommeil.", query = "masque de nuit visage" },
+]
+faq = [
+  { q = "Puis-je dormir maquillée une fois ?", a = "Mieux vaut éviter : même un démaquillage rapide avec une lingette réutilisable et de l'eau micellaire est préférable." },
 ]

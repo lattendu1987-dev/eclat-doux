@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -574,4 +574,37 @@ picks = [
 ]
 faq = [
   { q = "Czy krem do twarzy wystarczy pod oczy?", a = "Niektóre tak, ale kosmetyki pod oczy mają formuły dopasowane do tej wrażliwej okolicy. Sprawdź etykietę." },
+]
+
+[[guide]]
+slug = "pielegnacja-po-imprezie"
+icon = "🌅"
+title = "Poranek po imprezie: delikatna pielęgnacja dla wypoczętego wyglądu skóry"
+description = "Dokładny demakijaż, nawilżenie, płatki, chłodząca mgiełka: nawyki i kosmetyki dla komfortu skóry po wieczornym wyjściu."
+intro = "Po świątecznej kolacji lub długim wieczorze skóra może wyglądać na matową i zmęczoną. Delikatna pielęgnacja tego samego wieczoru i następnego ranka pomaga odzyskać świeży wygląd."
+sections = [
+  { h = "Wieczorem, nawet późno", bullets = [
+      "Zawsze zmyj makijaż, nawet szybko, delikatnym olejkiem lub mleczkiem.",
+      "Nałóż krem nawilżający lub maskę na noc.",
+      "Wypij przed snem dużą szklankę wody.",
+  ] },
+  { h = "Następnego ranka", bullets = [
+      "Łagodny żel, a potem chłodząca mgiełka lub tonik.",
+      "Nawilżające płatki pod oczy podczas śniadania.",
+      "Krem nawilżający i balsam do ust.",
+      "Lekki makijaż: często wystarczy odrobina rozświetlacza.",
+  ] },
+  { h = "Przydatne kosmetyki", bullets = [
+      "Mgiełka do twarzy, przyjemna i odświeżająca.",
+      "Płatki pod oczy, trzymane w lodówce dla większego chłodu.",
+      "Maska na noc do pozostawienia podczas snu.",
+  ] },
+]
+picks = [
+  { label = "Mgiełki do twarzy", why = "Na szybkie odświeżenie.", query = "hydrating face mist" },
+  { label = "Płatki pod oczy", why = "Szybki poranny krok.", query = "under eye patches" },
+  { label = "Maski na noc", why = "Pielęgnacja podczas snu.", query = "overnight face mask" },
+]
+faq = [
+  { q = "Czy raz można spać w makijażu?", a = "Lepiej tego unikać: nawet szybki demakijaż płynem micelarnym i płatkiem wielorazowym jest lepszy." },
 ]
