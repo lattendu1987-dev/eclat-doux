@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -607,4 +607,36 @@ picks = [
 ]
 faq = [
   { q = "Czy raz można spać w makijażu?", a = "Lepiej tego unikać: nawet szybki demakijaż płynem micelarnym i płatkiem wielorazowym jest lepszy." },
+]
+
+[[guide]]
+slug = "pielegnacja-brody-zima"
+icon = "🧔"
+title = "Broda zimą: prosta rutyna dla miękkiej i zadbanej brody"
+description = "Olejek, balsam, łagodny szampon, szczotka i grzebień: jak wybrać kosmetyki do brody, gdy przychodzi mróz. Także świetny pomysł na prezent."
+intro = "Mróz, wiatr i ogrzewanie często sprawiają, że broda staje się szorstka i trudniejsza do ułożenia. Rutyna w trzech krokach pomaga zachować ją miękką, schludną i przyjemną w dotyku."
+sections = [
+  { h = "Delikatne mycie", bullets = [
+      "Specjalny szampon do brody, łagodniejszy niż zwykły żel pod prysznic.",
+      "Dwa–trzy mycia w tygodniu wystarczą dla wielu bród.",
+      "Spłucz letnią wodą i osusz, delikatnie przykładając ręcznik.",
+  ] },
+  { h = "Odżywianie i układanie", bullets = [
+      "Kilka kropli olejku na lekko wilgotną brodę.",
+      "Balsam do dłuższych bród: odżywia i pomaga ułożyć.",
+      "Szczotka z naturalnego włosia lub drewniany grzebień do rozprowadzenia.",
+  ] },
+  { h = "Jak dobrze wybrać", bullets = [
+      "Wybierz lekką konsystencję, jeśli broda jest krótka.",
+      "Do codziennego użytku wybierz delikatny zapach lub produkt bezzapachowy.",
+      "Każdy nowy produkt najpierw wypróbuj na małym fragmencie skóry.",
+  ] },
+]
+picks = [
+  { label = "Olejki do brody", why = "Podstawa miękkiej brody.", query = "beard oil" },
+  { label = "Balsamy do brody", why = "Odżywiają i układają dłuższe brody.", query = "beard balm" },
+  { label = "Zestawy do pielęgnacji brody", why = "Szczotka, grzebień i kosmetyki: świetny prezent.", query = "beard grooming kit gift set" },
+]
+faq = [
+  { q = "Olejek czy balsam?", a = "Olejek pasuje do krótkich bród i dodaje miękkości. Balsam jest bogatszy i pomaga też ułożyć dłuższe brody. Wiele osób używa obu." },
 ]

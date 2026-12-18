@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -634,4 +634,37 @@ picks = [
 ]
 faq = [
   { q = "Puis-je dormir maquillée une fois ?", a = "Mieux vaut éviter : même un démaquillage rapide avec une lingette réutilisable et de l'eau micellaire est préférable." },
+]
+
+[[guide]]
+slug = "soin-barbe-hiver"
+date = "2026-12-18"
+icon = "🧔"
+title = "Barbe en hiver : la routine simple pour une barbe douce et nette"
+description = "Huile, baume, shampoing doux, brosse et peigne : les critères pour choisir ses soins de barbe quand le froid s'installe. Une idée cadeau aussi."
+intro = "Le froid, le vent et le chauffage rendent souvent la barbe plus rêche et plus difficile à discipliner. Une routine en trois gestes aide à la garder douce, nette et agréable au toucher."
+sections = [
+  { h = "Laver en douceur", bullets = [
+      "Un shampoing spécial barbe, plus doux qu'un gel douche classique.",
+      "Deux à trois lavages par semaine suffisent pour beaucoup de barbes.",
+      "Rincez à l'eau tiède et séchez en tamponnant avec une serviette.",
+  ] },
+  { h = "Nourrir et coiffer", bullets = [
+      "Quelques gouttes d'huile à barbe sur barbe encore légèrement humide.",
+      "Un baume pour les barbes plus longues : il nourrit et aide à discipliner.",
+      "Une brosse en poils naturels ou un peigne en bois pour répartir le soin.",
+  ] },
+  { h = "Bien choisir", bullets = [
+      "Préférez une texture légère si votre barbe est courte.",
+      "Choisissez un parfum discret ou sans parfum pour un usage quotidien.",
+      "Faites un essai sur une petite zone avec tout nouveau produit.",
+  ] },
+]
+picks = [
+  { label = "Huiles à barbe", why = "Le geste de base pour une barbe douce.", query = "huile a barbe" },
+  { label = "Baumes à barbe", why = "Pour nourrir et discipliner les barbes longues.", query = "baume barbe" },
+  { label = "Kits d'entretien de barbe", why = "Brosse, peigne et soins : une idée cadeau.", query = "kit entretien barbe coffret" },
+]
+faq = [
+  { q = "Huile ou baume, que choisir ?", a = "L'huile convient bien aux barbes courtes et apporte de la douceur. Le baume, plus riche, aide aussi à coiffer les barbes plus longues. Beaucoup utilisent les deux." },
 ]

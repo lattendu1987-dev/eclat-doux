@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -625,4 +625,37 @@ picks = [
 ]
 faq = [
   { q = "Is sleeping in makeup once okay?", a = "Best avoided: even a quick removal with micellar water and a reusable pad is better." },
+]
+
+[[guide]]
+slug = "winter-beard-care"
+date = "2026-12-18"
+icon = "🧔"
+title = "Beard care in winter: a simple routine for a soft, neat beard"
+description = "Oil, balm, gentle wash, brush and comb: how to choose beard care products when the cold sets in. A great gift idea too."
+intro = "Cold, wind and indoor heating often leave a beard rougher and harder to tame. A three-step routine helps keep it soft, neat and nice to the touch."
+sections = [
+  { h = "Wash gently", bullets = [
+      "A dedicated beard wash, gentler than regular shower gel.",
+      "Two to three washes a week are enough for many beards.",
+      "Rinse with lukewarm water and pat dry with a towel.",
+  ] },
+  { h = "Condition and style", bullets = [
+      "A few drops of beard oil on a slightly damp beard.",
+      "A balm for longer beards: it conditions and helps tame.",
+      "A natural bristle brush or wooden comb to spread the product.",
+  ] },
+  { h = "Choosing well", bullets = [
+      "Pick a light texture if your beard is short.",
+      "Choose a subtle or unscented formula for daily use.",
+      "Patch test any new product on a small area first.",
+  ] },
+]
+picks = [
+  { label = "Beard oils", why = "The basic step for a soft beard.", query = "beard oil" },
+  { label = "Beard balms", why = "To condition and tame longer beards.", query = "beard balm" },
+  { label = "Beard grooming kits", why = "Brush, comb and care: a great gift.", query = "beard grooming kit gift set" },
+]
+faq = [
+  { q = "Oil or balm: which one?", a = "Oil suits short beards and adds softness. Balm is richer and also helps style longer beards. Many people use both." },
 ]
