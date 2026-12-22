@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -667,4 +667,37 @@ picks = [
 ]
 faq = [
   { q = "Huile ou baume, que choisir ?", a = "L'huile convient bien aux barbes courtes et apporte de la douceur. Le baume, plus riche, aide aussi à coiffer les barbes plus longues. Beaucoup utilisent les deux." },
+]
+
+[[guide]]
+slug = "soin-corps-hydratant-hiver"
+date = "2026-12-22"
+icon = "🧴"
+title = "Peau du corps en hiver : les soins hydratants pour une peau douce"
+description = "Lait, crème, beurre de karité, huile sèche : les critères pour choisir son soin du corps quand le froid et le chauffage tiraillent la peau."
+intro = "En hiver, les vêtements épais, les douches chaudes et le chauffage laissent souvent la peau du corps sèche et inconfortable. Le bon soin, appliqué au bon moment, aide à retrouver une sensation de douceur."
+sections = [
+  { h = "Choisir sa texture", bullets = [
+      "Le lait corps : léger et rapide à appliquer, idéal le matin.",
+      "La crème ou le beurre de karité : plus riches, parfaits pour le soir.",
+      "L'huile sèche : pénètre vite et laisse un joli fini satiné.",
+  ] },
+  { h = "Les bons gestes", bullets = [
+      "Appliquez le soin sur peau encore légèrement humide, juste après la douche.",
+      "Préférez une eau tiède plutôt que très chaude.",
+      "Insistez sur les zones les plus sèches : coudes, genoux, tibias.",
+  ] },
+  { h = "Bien choisir", bullets = [
+      "Une formule sans parfum si vous avez la peau sensible.",
+      "Un grand format avec pompe pour un usage quotidien pratique.",
+      "Faites un essai sur une petite zone avec tout nouveau produit.",
+  ] },
+]
+picks = [
+  { label = "Laits corps hydratants", why = "Le soin léger du quotidien.", query = "lait corps hydratant peau seche" },
+  { label = "Beurres de karité pour le corps", why = "La texture riche pour le soir.", query = "beurre de karite corps" },
+  { label = "Huiles sèches pour le corps", why = "Douceur et fini satiné.", query = "huile seche corps" },
+]
+faq = [
+  { q = "Matin ou soir ?", a = "Le meilleur moment est juste après la douche, quel que soit l'horaire. Beaucoup choisissent un lait léger le matin et une texture plus riche le soir." },
 ]

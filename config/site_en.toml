@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -658,4 +658,37 @@ picks = [
 ]
 faq = [
   { q = "Oil or balm: which one?", a = "Oil suits short beards and adds softness. Balm is richer and also helps style longer beards. Many people use both." },
+]
+
+[[guide]]
+slug = "winter-body-moisturiser"
+date = "2026-12-22"
+icon = "🧴"
+title = "Body skin in winter: moisturising care for soft skin"
+description = "Lotion, cream, shea butter, dry oil: how to choose a body product when cold weather and heating leave skin feeling tight."
+intro = "In winter, thick clothes, hot showers and indoor heating often leave body skin dry and uncomfortable. The right product, applied at the right time, helps bring back a soft feel."
+sections = [
+  { h = "Choose your texture", bullets = [
+      "Body lotion: light and quick to apply, ideal in the morning.",
+      "Cream or shea butter: richer, perfect for the evening.",
+      "Dry oil: absorbs quickly and leaves a lovely satin finish.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Apply on slightly damp skin, right after your shower.",
+      "Choose lukewarm rather than very hot water.",
+      "Focus on the driest areas: elbows, knees, shins.",
+  ] },
+  { h = "Choosing well", bullets = [
+      "A fragrance-free formula if your skin is sensitive.",
+      "A large pump bottle for easy daily use.",
+      "Patch test any new product on a small area first.",
+  ] },
+]
+picks = [
+  { label = "Moisturising body lotions", why = "The light everyday step.", query = "moisturizing body lotion dry skin" },
+  { label = "Shea body butters", why = "The rich texture for the evening.", query = "shea body butter" },
+  { label = "Dry body oils", why = "Softness and a satin finish.", query = "dry body oil" },
+]
+faq = [
+  { q = "Morning or evening?", a = "The best time is right after your shower, whatever the hour. Many people use a light lotion in the morning and a richer texture at night." },
 ]

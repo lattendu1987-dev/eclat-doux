@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -639,4 +639,36 @@ picks = [
 ]
 faq = [
   { q = "Olejek czy balsam?", a = "Olejek pasuje do krótkich bród i dodaje miękkości. Balsam jest bogatszy i pomaga też ułożyć dłuższe brody. Wiele osób używa obu." },
+]
+
+[[guide]]
+slug = "nawilzanie-ciala-zima"
+icon = "🧴"
+title = "Skóra ciała zimą: nawilżająca pielęgnacja dla miękkiej skóry"
+description = "Mleczko, krem, masło shea, suchy olejek: jak wybrać kosmetyk do ciała, gdy mróz i ogrzewanie sprawiają, że skóra jest napięta."
+intro = "Zimą grube ubrania, gorące prysznice i ogrzewanie często pozostawiają skórę ciała suchą i nieprzyjemną. Odpowiedni kosmetyk, nałożony we właściwym momencie, pomaga odzyskać uczucie miękkości."
+sections = [
+  { h = "Wybierz konsystencję", bullets = [
+      "Mleczko do ciała: lekkie i szybkie w aplikacji, idealne rano.",
+      "Krem lub masło shea: bogatsze, idealne na wieczór.",
+      "Suchy olejek: szybko się wchłania i daje satynowe wykończenie.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Nakładaj na lekko wilgotną skórę, zaraz po prysznicu.",
+      "Wybieraj letnią zamiast bardzo gorącej wody.",
+      "Skup się na najbardziej suchych miejscach: łokcie, kolana, golenie.",
+  ] },
+  { h = "Jak dobrze wybrać", bullets = [
+      "Formuła bezzapachowa, jeśli masz wrażliwą skórę.",
+      "Duże opakowanie z pompką do wygodnego codziennego użytku.",
+      "Każdy nowy produkt najpierw wypróbuj na małym fragmencie skóry.",
+  ] },
+]
+picks = [
+  { label = "Nawilżające mleczka do ciała", why = "Lekki codzienny krok.", query = "moisturizing body lotion dry skin" },
+  { label = "Masła shea do ciała", why = "Bogata konsystencja na wieczór.", query = "shea body butter" },
+  { label = "Suche olejki do ciała", why = "Miękkość i satynowe wykończenie.", query = "dry body oil" },
+]
+faq = [
+  { q = "Rano czy wieczorem?", a = "Najlepszy moment to zaraz po prysznicu, niezależnie od pory. Wiele osób używa lekkiego mleczka rano i bogatszej konsystencji wieczorem." },
 ]
