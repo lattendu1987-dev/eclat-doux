@@ -3,3 +3,18 @@
 affid = "3138840"
 # Black Friday terminé : codes FR, PL (3 déc.) et UK (4 déc.) retirés.
 # Promo de Noël terminée le 13 décembre 2026 : codes retirés.
+
+[en]
+mid = "7035"
+store = "AliExpress UK"
+landing = "https://www.aliexpress.com/ssr/300003465/gb-main-venue?disableNav=YES&pha_manifest=ssr&_immersiveMode=true&businessCode=guide"
+periods = ["Boxing Day sale: from December 25, 5 pm to December 28, 4:59 pm (UK time)"]
+note = "For UK shoppers, on selected items. One code per order, not combinable with other promotions. Full terms on AliExpress."
+codes = [
+  ["PDGB02", "£2 off orders over £15"],
+  ["PDGB05", "£4 off orders over £32"],
+  ["PDGB12", "£9 off orders over £80"],
+  ["PDGB20", "£15 off orders over £140"],
+  ["PDGB30", "£25 off orders over £215"],
+  ["PDGB45", "£35 off orders over £320"],
+]
