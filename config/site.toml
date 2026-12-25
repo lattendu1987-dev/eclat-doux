@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -700,4 +700,37 @@ picks = [
 ]
 faq = [
   { q = "Matin ou soir ?", a = "Le meilleur moment est juste après la douche, quel que soit l'horaire. Beaucoup choisissent un lait léger le matin et une texture plus riche le soir." },
+]
+
+[[guide]]
+slug = "trousse-toilette-voyage"
+date = "2026-12-25"
+icon = "🧳"
+title = "Trousse de toilette de voyage : bien la préparer pour les fêtes et les week-ends"
+description = "Flacons rechargeables, formats mini, trousse suspendue, soins solides : les critères pour une trousse de toilette pratique et légère en voyage."
+intro = "Entre les visites en famille et les week-ends de fin d'année, une trousse de toilette bien pensée évite les oublis et les fuites dans la valise. Voici comment la préparer simplement."
+sections = [
+  { h = "Les essentiels", bullets = [
+      "Un démaquillant, un nettoyant doux et votre crème habituelle.",
+      "Un baume à lèvres et une crème mains, indispensables en hiver.",
+      "Une brosse ou un peigne pliable et quelques élastiques.",
+  ] },
+  { h = "Gagner de la place", bullets = [
+      "Des flacons rechargeables de 100 ml maximum pour l'avion.",
+      "Des soins solides : shampoing, savon ou démaquillant, sans risque de fuite.",
+      "Des formats mini ou des échantillons pour les courts séjours.",
+  ] },
+  { h = "Bien choisir sa trousse", bullets = [
+      "Une trousse suspendue, pratique quand la salle de bain est petite.",
+      "Une trousse transparente pour passer les contrôles à l'aéroport.",
+      "Un tissu imperméable et facile à nettoyer.",
+  ] },
+]
+picks = [
+  { label = "Trousses de toilette suspendues", why = "Tout à portée de main, même dans une petite salle de bain.", query = "trousse de toilette suspendue voyage" },
+  { label = "Kits de flacons de voyage", why = "Vos soins préférés en petit format.", query = "kit flacons voyage rechargeables silicone" },
+  { label = "Shampoings solides", why = "Légers et sans risque de fuite.", query = "shampoing solide" },
+]
+faq = [
+  { q = "Comment éviter les fuites dans la valise ?", a = "Remplissez les flacons aux trois quarts, ajoutez un film étirable sous le bouchon et rangez-les dans une pochette fermée. Les soins solides évitent le problème." },
 ]

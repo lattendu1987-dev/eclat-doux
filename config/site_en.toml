@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -691,4 +691,37 @@ picks = [
 ]
 faq = [
   { q = "Morning or evening?", a = "The best time is right after your shower, whatever the hour. Many people use a light lotion in the morning and a richer texture at night." },
+]
+
+[[guide]]
+slug = "travel-toiletry-bag"
+date = "2026-12-25"
+icon = "🧳"
+title = "Travel toiletry bag: how to pack it for the holidays and weekends away"
+description = "Refillable bottles, mini sizes, hanging bag, solid products: what to look for in a practical, light toiletry bag for travel."
+intro = "Between family visits and end-of-year weekends, a well-planned toiletry bag avoids forgotten items and leaks in your suitcase. Here is how to pack it simply."
+sections = [
+  { h = "The essentials", bullets = [
+      "Make-up remover, a gentle cleanser and your usual cream.",
+      "Lip balm and hand cream, must-haves in winter.",
+      "A folding brush or comb and a few hair ties.",
+  ] },
+  { h = "Save space", bullets = [
+      "Refillable bottles of 100 ml or less for flights.",
+      "Solid products: shampoo, soap or cleanser, with no risk of leaks.",
+      "Mini sizes or samples for short trips.",
+  ] },
+  { h = "Choosing your bag", bullets = [
+      "A hanging bag, handy when the bathroom is small.",
+      "A clear bag for airport security.",
+      "A waterproof, easy-to-clean fabric.",
+  ] },
+]
+picks = [
+  { label = "Hanging toiletry bags", why = "Everything to hand, even in a small bathroom.", query = "hanging toiletry bag travel" },
+  { label = "Travel bottle sets", why = "Your favourite products in small sizes.", query = "silicone travel bottles set" },
+  { label = "Solid shampoo bars", why = "Light and leak-free.", query = "solid shampoo bar" },
+]
+faq = [
+  { q = "How do I stop leaks in my suitcase?", a = "Fill bottles three quarters full, add cling film under the cap and keep them in a closed pouch. Solid products avoid the problem altogether." },
 ]

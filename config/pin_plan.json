@@ -127,20 +127,20 @@
    "en:perfume-gift-christmas:c"
   ],
   "2026-12-26": [
+   "fr:trousse-toilette-voyage:a",
    "fr:soin-corps-hydratant-hiver:a",
    "fr:soin-corps-hydratant-hiver:b",
+   "fr:trousse-toilette-voyage:b",
    "fr:accessoires-beaute-cadeau-noel:c",
    "fr:vernis-ongles-fetes:c",
    "fr:soin-contour-yeux-hiver:c",
-   "fr:routine-beaute-lendemain-fete:c",
-   "fr:soin-barbe-hiver:c",
+   "en:travel-toiletry-bag:a",
    "en:winter-body-moisturiser:a",
    "en:winter-body-moisturiser:b",
+   "en:travel-toiletry-bag:b",
    "en:beauty-accessories-christmas-gifts:c",
    "en:holiday-nail-polish-manicure:c",
-   "en:eye-cream-winter-care:c",
-   "en:morning-after-party-skincare:c",
-   "en:winter-beard-care:c"
+   "en:eye-cream-winter-care:c"
   ]
  }
 }

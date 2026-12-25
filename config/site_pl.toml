@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -671,4 +671,36 @@ picks = [
 ]
 faq = [
   { q = "Rano czy wieczorem?", a = "Najlepszy moment to zaraz po prysznicu, niezależnie od pory. Wiele osób używa lekkiego mleczka rano i bogatszej konsystencji wieczorem." },
+]
+
+[[guide]]
+slug = "kosmetyczka-podrozna"
+icon = "🧳"
+title = "Kosmetyczka podróżna: jak ją spakować na święta i weekendowe wyjazdy"
+description = "Butelki wielokrotnego użytku, mini formaty, kosmetyczka do zawieszenia, kosmetyki w kostce: na co zwrócić uwagę, by kosmetyczka była praktyczna i lekka."
+intro = "Między rodzinnymi wizytami a wyjazdami na koniec roku dobrze przemyślana kosmetyczka pozwala uniknąć zapomnianych rzeczy i wycieków w walizce. Oto jak ją prosto spakować."
+sections = [
+  { h = "Niezbędnik", bullets = [
+      "Płyn do demakijażu, delikatny żel do mycia i twój ulubiony krem.",
+      "Balsam do ust i krem do rąk, niezbędne zimą.",
+      "Składana szczotka lub grzebień i kilka gumek do włosów.",
+  ] },
+  { h = "Oszczędność miejsca", bullets = [
+      "Butelki wielokrotnego użytku do 100 ml na lot samolotem.",
+      "Kosmetyki w kostce: szampon, mydło lub produkt do demakijażu, bez ryzyka wycieku.",
+      "Mini formaty lub próbki na krótkie wyjazdy.",
+  ] },
+  { h = "Jak wybrać kosmetyczkę", bullets = [
+      "Kosmetyczka do zawieszenia, wygodna w małej łazience.",
+      "Przezroczysta kosmetyczka na kontrolę na lotnisku.",
+      "Wodoodporny materiał, łatwy do czyszczenia.",
+  ] },
+]
+picks = [
+  { label = "Kosmetyczki do zawieszenia", why = "Wszystko pod ręką, nawet w małej łazience.", query = "hanging toiletry bag travel" },
+  { label = "Zestawy butelek podróżnych", why = "Ulubione kosmetyki w małym formacie.", query = "silicone travel bottles set" },
+  { label = "Szampony w kostce", why = "Lekkie i bez ryzyka wycieku.", query = "solid shampoo bar" },
+]
+faq = [
+  { q = "Jak uniknąć wycieków w walizce?", a = "Napełniaj butelki do trzech czwartych, dodaj folię pod nakrętkę i trzymaj je w zamkniętym etui. Kosmetyki w kostce rozwiązują problem." },
 ]
