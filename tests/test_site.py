@@ -170,6 +170,7 @@ class PromoCodesTest(unittest.TestCase):
         self.assertNotIn("11FRBF23", fr)
         self.assertNotIn("12CSFR10", fr)
         self.assertNotIn("IFPDX2DG", en)
+        self.assertNotIn("PDGB12", en)
         pl = (out / "pl" / "black-friday.html").read_text(encoding="utf-8")
         self.assertNotIn("PLBF24", pl)
 
