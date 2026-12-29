@@ -4,3 +4,19 @@ affid = "3138840"
 # Black Friday terminé : codes FR, PL (3 déc.) et UK (4 déc.) retirés.
 # Promo de Noël terminée le 13 décembre 2026 : codes retirés.
 # Boxing Day UK terminé le 28 déc. : codes retirés.
+
+[fr]
+mid = "26009"
+store = "AliExpress France"
+landing = "https://www.aliexpress.com/ssr/300003537/glo-main-venue-j93aqz?disableNav=YES&pha_manifest=ssr&_immersiveMode=true&businessCode=guide"
+periods = ["Local Day : du vendredi 1er janvier (0 h) au jeudi 7 janvier 2027 (23 h 59, heure de Paris)"]
+note = "Valables sur les articles sélectionnés par AliExpress, un code par commande, non cumulables avec d'autres promotions."
+codes = [
+  ["FRLD02", "2 € de remise dès 19 € d'achat"],
+  ["FRLD05", "5 € de remise dès 45 € d'achat"],
+  ["FRLD07", "7 € de remise dès 79 € d'achat"],
+  ["FRLD15", "15 € de remise dès 149 € d'achat"],
+  ["FRLD26", "26 € de remise dès 239 € d'achat"],
+  ["FRLD40", "40 € de remise dès 369 € d'achat"],
+  ["FRLD46", "46 € de remise dès 459 € d'achat"],
+]
