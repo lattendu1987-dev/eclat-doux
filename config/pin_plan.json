@@ -143,14 +143,20 @@
    "en:eye-cream-winter-care:c"
   ],
   "2027-01-02": [
+   "fr:rouleau-gua-sha-visage:a",
+   "fr:rouleau-gua-sha-visage:b",
    "fr:routine-beaute-lendemain-fete:c",
    "fr:soin-barbe-hiver:c",
    "fr:soin-corps-hydratant-hiver:c",
    "fr:trousse-toilette-voyage:c",
+   "fr:rouleau-gua-sha-visage:c",
+   "en:face-roller-gua-sha:a",
+   "en:face-roller-gua-sha:b",
    "en:morning-after-party-skincare:c",
    "en:winter-beard-care:c",
    "en:winter-body-moisturiser:c",
-   "en:travel-toiletry-bag:c"
+   "en:travel-toiletry-bag:c",
+   "en:face-roller-gua-sha:c"
   ]
  }
 }

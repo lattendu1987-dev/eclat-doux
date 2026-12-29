@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -733,4 +733,37 @@ picks = [
 ]
 faq = [
   { q = "Comment éviter les fuites dans la valise ?", a = "Remplissez les flacons aux trois quarts, ajoutez un film étirable sous le bouchon et rangez-les dans une pochette fermée. Les soins solides évitent le problème." },
+]
+
+[[guide]]
+slug = "rouleau-gua-sha-visage"
+date = "2026-12-29"
+icon = "💆"
+title = "Rouleau visage et gua sha : bien les choisir pour un moment de détente"
+description = "Quartz rose, jade, inox, rouleau ou pierre gua sha : les critères pour choisir son accessoire de massage du visage et l'utiliser en douceur."
+intro = "Le rouleau visage et la pierre gua sha sont devenus des incontournables des routines beauté. Utilisés quelques minutes avec votre soin habituel, ils offrent un vrai moment de détente et une sensation de fraîcheur."
+sections = [
+  { h = "Rouleau ou gua sha ?", bullets = [
+      "Le rouleau : simple à prendre en main, idéal pour débuter.",
+      "La pierre gua sha : plate, elle épouse les contours du visage.",
+      "Beaucoup choisissent un coffret qui réunit les deux.",
+  ] },
+  { h = "Choisir la matière", bullets = [
+      "Le quartz rose ou le jade : agréables et naturellement frais au toucher.",
+      "L'inox : très facile à nettoyer et encore plus frais après un passage au réfrigérateur.",
+      "Vérifiez que les bords sont bien polis et sans aspérités.",
+  ] },
+  { h = "Les bons gestes", bullets = [
+      "Appliquez d'abord une huile ou un sérum pour que l'outil glisse.",
+      "Faites des mouvements légers, du centre du visage vers l'extérieur.",
+      "Nettoyez l'accessoire à l'eau savonneuse après chaque utilisation.",
+  ] },
+]
+picks = [
+  { label = "Coffrets rouleau et gua sha", why = "Les deux accessoires réunis, une jolie idée cadeau.", query = "coffret rouleau visage gua sha quartz rose" },
+  { label = "Rouleaux visage en inox", why = "Frais, solides et faciles à nettoyer.", query = "rouleau visage inox" },
+  { label = "Huiles visage pour massage", why = "Pour que l'accessoire glisse en douceur.", query = "huile visage massage gua sha" },
+]
+faq = [
+  { q = "Le matin ou le soir ?", a = "Les deux conviennent. Le matin, un outil sorti du réfrigérateur apporte une sensation de fraîcheur ; le soir, quelques minutes de massage font un joli rituel de détente." },
 ]

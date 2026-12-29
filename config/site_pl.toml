@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -703,4 +703,36 @@ picks = [
 ]
 faq = [
   { q = "Jak uniknąć wycieków w walizce?", a = "Napełniaj butelki do trzech czwartych, dodaj folię pod nakrętkę i trzymaj je w zamkniętym etui. Kosmetyki w kostce rozwiązują problem." },
+]
+
+[[guide]]
+slug = "roller-gua-sha-do-twarzy"
+icon = "💆"
+title = "Roller do twarzy i gua sha: jak je wybrać na chwilę relaksu"
+description = "Kwarc różowy, jadeit, stal nierdzewna, roller czy kamień gua sha: na co zwrócić uwagę przy wyborze akcesorium do masażu twarzy i jak go delikatnie używać."
+intro = "Roller do twarzy i kamień gua sha stały się ulubieńcami rutyn pielęgnacyjnych. Używane przez kilka minut z ulubionym kosmetykiem dają prawdziwą chwilę relaksu i uczucie świeżości."
+sections = [
+  { h = "Roller czy gua sha?", bullets = [
+      "Roller: łatwy w użyciu, idealny na początek.",
+      "Kamień gua sha: płaski, dopasowuje się do konturów twarzy.",
+      "Wiele osób wybiera zestaw z oboma.",
+  ] },
+  { h = "Wybór materiału", bullets = [
+      "Kwarc różowy lub jadeit: przyjemne i naturalnie chłodne w dotyku.",
+      "Stal nierdzewna: bardzo łatwa w czyszczeniu i jeszcze chłodniejsza po chwili w lodówce.",
+      "Sprawdź, czy krawędzie są dobrze wypolerowane i gładkie.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Najpierw nałóż olejek lub serum, by akcesorium się ślizgało.",
+      "Wykonuj lekkie ruchy od środka twarzy na zewnątrz.",
+      "Po każdym użyciu umyj akcesorium wodą z mydłem.",
+  ] },
+]
+picks = [
+  { label = "Zestawy roller i gua sha", why = "Oba akcesoria razem, ładny pomysł na prezent.", query = "rose quartz face roller gua sha set" },
+  { label = "Rollery do twarzy ze stali", why = "Chłodne, solidne i łatwe w czyszczeniu.", query = "stainless steel face roller" },
+  { label = "Olejki do masażu twarzy", why = "By akcesorium delikatnie się ślizgało.", query = "facial oil for gua sha" },
+]
+faq = [
+  { q = "Rano czy wieczorem?", a = "Oba są dobre. Rano akcesorium prosto z lodówki daje uczucie świeżości; wieczorem kilka minut masażu to przyjemny rytuał relaksu." },
 ]

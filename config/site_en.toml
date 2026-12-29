@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -724,4 +724,37 @@ picks = [
 ]
 faq = [
   { q = "How do I stop leaks in my suitcase?", a = "Fill bottles three quarters full, add cling film under the cap and keep them in a closed pouch. Solid products avoid the problem altogether." },
+]
+
+[[guide]]
+slug = "face-roller-gua-sha"
+date = "2026-12-29"
+icon = "💆"
+title = "Face roller and gua sha: how to choose them for a relaxing moment"
+description = "Rose quartz, jade, stainless steel, roller or gua sha stone: what to look for when choosing a facial massage tool and how to use it gently."
+intro = "Face rollers and gua sha stones have become beauty routine favourites. Used for a few minutes with your usual skincare, they offer a truly relaxing moment and a cool, fresh feel."
+sections = [
+  { h = "Roller or gua sha?", bullets = [
+      "The roller: easy to handle, ideal for beginners.",
+      "The gua sha stone: flat, it follows the contours of the face.",
+      "Many people choose a set with both.",
+  ] },
+  { h = "Choose the material", bullets = [
+      "Rose quartz or jade: pleasant and naturally cool to the touch.",
+      "Stainless steel: very easy to clean and even cooler after time in the fridge.",
+      "Check the edges are well polished and smooth.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Apply an oil or serum first so the tool glides.",
+      "Use light strokes, from the centre of the face outwards.",
+      "Clean the tool with soapy water after each use.",
+  ] },
+]
+picks = [
+  { label = "Roller and gua sha sets", why = "Both tools together, a lovely gift idea.", query = "rose quartz face roller gua sha set" },
+  { label = "Stainless steel face rollers", why = "Cool, sturdy and easy to clean.", query = "stainless steel face roller" },
+  { label = "Facial massage oils", why = "So the tool glides gently.", query = "facial oil for gua sha" },
+]
+faq = [
+  { q = "Morning or evening?", a = "Both work. In the morning, a tool straight from the fridge feels refreshing; in the evening, a few minutes of massage make a lovely relaxing ritual." },
 ]
