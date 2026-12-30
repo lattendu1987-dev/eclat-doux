@@ -20,3 +20,22 @@ codes = [
   ["FRLD40", "40 € de remise dès 369 € d'achat"],
   ["FRLD46", "46 € de remise dès 459 € d'achat"],
 ]
+
+[en]
+mid = "6378"
+store = "AliExpress"
+landing = "https://www.aliexpress.com/"
+periods = ["Choice Day (US shoppers): January 1 to January 7, 2027 (11:59 pm Eastern Time) — up to 70% off selected items", "New customers (US): welcome codes valid until March 31, 2027"]
+note = "For shoppers in the United States, on selected items. One code per order, not combinable with other promotions. Full terms on AliExpress."
+codes = [
+  ["AFFUS2", "$2 off orders over $15"],
+  ["AFFUS4", "$4 off orders over $30"],
+  ["AFFUS9", "$9 off orders over $65"],
+  ["AFFUS15", "$15 off orders over $110"],
+  ["AFFUS32", "$32 off orders over $225"],
+  ["AFFUS45", "$45 off orders over $325"],
+  ["AFFUS58", "$58 off orders over $420"],
+  ["NEWUSOFF003", "New customers: $3 off orders over $10"],
+  ["NEWUSOFF005", "New customers: $5 off orders over $20"],
+  ["NEWUSOFF12", "New customers: $12 off orders over $80"],
+]
