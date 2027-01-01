@@ -10,7 +10,7 @@ name = "Éclat Doux"
 tagline = "Guides d'achat pour prendre soin de sa peau, surtout quand le froid et le chauffage l'assèchent."
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/"
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "baume-levres-gercees"
@@ -766,4 +766,37 @@ picks = [
 ]
 faq = [
   { q = "Le matin ou le soir ?", a = "Les deux conviennent. Le matin, un outil sorti du réfrigérateur apporte une sensation de fraîcheur ; le soir, quelques minutes de massage font un joli rituel de détente." },
+]
+
+[[guide]]
+slug = "cheveux-electriques-hiver"
+date = "2027-01-01"
+icon = "⚡"
+title = "Cheveux électriques en hiver : les astuces et accessoires pour les discipliner"
+description = "Brosse en poils naturels, taie en satin, spray démêlant, bonnet doublé : les critères pour limiter l'électricité statique dans les cheveux quand il fait froid."
+intro = "Bonnets, pulls en laine et air sec : en hiver, les cheveux se chargent vite en électricité et se dressent sur la tête. Quelques gestes et accessoires simples aident à les garder plus disciplinés."
+sections = [
+  { h = "Les bons accessoires", bullets = [
+      "Une brosse en poils naturels ou un peigne en bois plutôt qu'en plastique.",
+      "Une taie d'oreiller en satin pour limiter les frottements la nuit.",
+      "Un bonnet doublé de satin pour protéger les cheveux sous la laine.",
+  ] },
+  { h = "Les gestes qui aident", bullets = [
+      "Un soin sans rinçage ou quelques gouttes d'huile sur les longueurs.",
+      "Un après-shampoing à chaque lavage pour des cheveux plus doux.",
+      "Un séchage à air tiède plutôt que brûlant.",
+  ] },
+  { h = "L'astuce express", bullets = [
+      "Passez les mains légèrement humides sur les cheveux.",
+      "Un voile de spray coiffant sur la brosse avant de coiffer.",
+      "Un humidificateur dans la chambre si l'air est très sec.",
+  ] },
+]
+picks = [
+  { label = "Brosses en poils naturels", why = "Pour coiffer en douceur.", query = "brosse cheveux poils de sanglier" },
+  { label = "Bonnets doublés satin", why = "Protègent les cheveux sous la laine.", query = "bonnet double satin femme" },
+  { label = "Sprays démêlants sans rinçage", why = "Pour des longueurs plus souples.", query = "spray demelant sans rincage cheveux" },
+]
+faq = [
+  { q = "Pourquoi mes cheveux sont-ils électriques en hiver ?", a = "L'air sec et les frottements avec la laine ou les matières synthétiques chargent les cheveux en électricité statique. Des cheveux bien hydratés et des matières douces comme le satin aident à limiter le phénomène." },
 ]

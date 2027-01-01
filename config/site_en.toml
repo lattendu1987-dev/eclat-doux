@@ -7,7 +7,7 @@ tagline = "Buying guides to care for your skin, especially when cold weather and
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/en/"
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "lip-balm-chapped-lips"
@@ -757,4 +757,37 @@ picks = [
 ]
 faq = [
   { q = "Morning or evening?", a = "Both work. In the morning, a tool straight from the fridge feels refreshing; in the evening, a few minutes of massage make a lovely relaxing ritual." },
+]
+
+[[guide]]
+slug = "static-hair-winter"
+date = "2027-01-01"
+icon = "⚡"
+title = "Static hair in winter: tips and accessories to tame it"
+description = "Natural bristle brush, satin pillowcase, leave-in spray, lined beanie: what to look for to reduce static in your hair when it's cold."
+intro = "Beanies, wool jumpers and dry air: in winter, hair quickly builds up static and stands on end. A few simple habits and accessories help keep it smoother."
+sections = [
+  { h = "The right accessories", bullets = [
+      "A natural bristle brush or wooden comb rather than plastic.",
+      "A satin pillowcase to reduce friction at night.",
+      "A satin-lined beanie to protect hair under wool.",
+  ] },
+  { h = "Helpful habits", bullets = [
+      "A leave-in conditioner or a few drops of oil on the lengths.",
+      "Conditioner at every wash for softer hair.",
+      "Blow-dry on warm rather than hot.",
+  ] },
+  { h = "The quick fix", bullets = [
+      "Run slightly damp hands over your hair.",
+      "A light mist of styling spray on the brush before brushing.",
+      "A humidifier in the bedroom if the air is very dry.",
+  ] },
+]
+picks = [
+  { label = "Natural bristle brushes", why = "For gentle brushing.", query = "boar bristle hair brush" },
+  { label = "Satin-lined beanies", why = "Protect hair under wool.", query = "satin lined beanie" },
+  { label = "Leave-in detangling sprays", why = "For softer lengths.", query = "leave in detangler spray" },
+]
+faq = [
+  { q = "Why is my hair so static in winter?", a = "Dry air and friction with wool or synthetic fabrics build up static in hair. Well-moisturised hair and soft materials like satin help limit it." },
 ]

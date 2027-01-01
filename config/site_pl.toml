@@ -7,7 +7,7 @@ tagline = "Poradniki zakupowe o pielęgnacji skóry, zwłaszcza gdy mróz i ogrz
 base_url = "https://lattendu1987-dev.github.io/eclat-doux/pl/"
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "balsam-do-ust-spierzchniete-usta"
@@ -735,4 +735,36 @@ picks = [
 ]
 faq = [
   { q = "Rano czy wieczorem?", a = "Oba są dobre. Rano akcesorium prosto z lodówki daje uczucie świeżości; wieczorem kilka minut masażu to przyjemny rytuał relaksu." },
+]
+
+[[guide]]
+slug = "elektryzujace-sie-wlosy-zima"
+icon = "⚡"
+title = "Elektryzujące się włosy zimą: triki i akcesoria, by je okiełznać"
+description = "Szczotka z naturalnego włosia, satynowa poszewka, spray bez spłukiwania, czapka z podszewką: na co zwrócić uwagę, by ograniczyć elektryzowanie się włosów w zimie."
+intro = "Czapki, wełniane swetry i suche powietrze: zimą włosy szybko się elektryzują i stają dęba. Kilka prostych nawyków i akcesoriów pomaga je utrzymać gładsze."
+sections = [
+  { h = "Odpowiednie akcesoria", bullets = [
+      "Szczotka z naturalnego włosia lub drewniany grzebień zamiast plastiku.",
+      "Satynowa poszewka na poduszkę, by ograniczyć tarcie w nocy.",
+      "Czapka z satynową podszewką chroniąca włosy pod wełną.",
+  ] },
+  { h = "Pomocne nawyki", bullets = [
+      "Odżywka bez spłukiwania lub kilka kropli olejku na długość włosów.",
+      "Odżywka przy każdym myciu dla bardziej miękkich włosów.",
+      "Suszenie letnim, a nie gorącym powietrzem.",
+  ] },
+  { h = "Szybki trik", bullets = [
+      "Przeciągnij lekko wilgotnymi dłońmi po włosach.",
+      "Odrobina lakieru na szczotce przed czesaniem.",
+      "Nawilżacz w sypialni, jeśli powietrze jest bardzo suche.",
+  ] },
+]
+picks = [
+  { label = "Szczotki z naturalnego włosia", why = "Do delikatnego czesania.", query = "boar bristle hair brush" },
+  { label = "Czapki z satynową podszewką", why = "Chronią włosy pod wełną.", query = "satin lined beanie" },
+  { label = "Spraye ułatwiające rozczesywanie", why = "Dla bardziej miękkich włosów.", query = "leave in detangler spray" },
+]
+faq = [
+  { q = "Dlaczego moje włosy elektryzują się zimą?", a = "Suche powietrze i tarcie o wełnę lub syntetyki powodują gromadzenie się ładunków w włosach. Dobrze nawilżone włosy i miękkie materiały, takie jak satyna, pomagają to ograniczyć." },
 ]
